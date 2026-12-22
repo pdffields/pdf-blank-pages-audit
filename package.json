@@ -1,0 +1,24 @@
+{
+  "name": "pdf-blank-pages-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI to audit PDF page count parity (duplex even & booklet multiple-of-4 padding), page dimensions, and near-empty pages locally before printing.",
+  "type": "module",
+  "bin": {
+    "pdf-blank-pages-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "pdf",
+    "add-blank-page-to-pdf",
+    "duplex-printing",
+    "booklet-padding",
+    "pdf-page-count",
+    "pdf-audit",
+    "cli"
+  ],
+  "author": "PDFFields",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/add-blank-page-to-pdf"
+}
